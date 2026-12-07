@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Serif+JP:wght@400;600;700;900&family=Shippori+Mincho+B1:wght@400;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-serif-jp: "Noto Serif JP", serif;
+  --font-mincho: "Shippori Mincho B1", serif;
+  --font-grotesk: "Space Grotesk", sans-serif;
+  
+  --color-ink: #0A0A0F;
+  --color-obsidian: #12121A;
+  --color-gold: #C9A84C;
+  --color-gold-glow: #F2D07A;
+  --color-sakura: #E8A5B0;
+  --color-paper: #F5F0E8;
+  --color-silver: #8A8A9A;
+}
+
+body {
+  background-color: #0A0A0F;
+  color: #F5F0E8;
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom Utilities and Animations */
+.glass-panel {
+  background: rgba(18, 18, 26, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(201, 168, 76, 0.1);
+  transition: all 400ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel:hover {
+  border-color: rgba(201, 168, 76, 0.3);
+  box-shadow: 0 4px 30px rgba(201, 168, 76, 0.05);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #F2D07A 0%, #C9A84C 50%, #8A6D24 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-btn {
+  background: linear-gradient(135deg, #F2D07A 0%, #C9A84C 100%);
+  color: #0A0A0F;
+  font-weight: 500;
+  border: none;
+  box-shadow: 0 0 15px rgba(201, 168, 76, 0.2);
+  transition: all 300ms ease;
+}
+
+.gold-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 25px rgba(242, 208, 122, 0.4);
+}
+
+.gold-btn:active {
+  transform: translateY(1px);
+}
+
+.gold-outline-btn {
+  border: 1px solid rgba(201, 168, 76, 0.4);
+  background: transparent;
+  color: #C9A84C;
+  transition: all 300ms ease;
+}
+
+.gold-outline-btn:hover {
+  background: rgba(201, 168, 76, 0.08);
+  border-color: #F2D07A;
+  color: #F2D07A;
+}
+
+/* Custom scrollbar for luxurious feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 168, 76, 0.2);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(201, 168, 76, 0.4);
+}
+
+/* Kanji stroke render keyframe */
+@keyframes strokeReveal {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.stroke-rev {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  animation: strokeReveal 2.5s ease-out forwards;
+}
+
+/* Card flip style */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
