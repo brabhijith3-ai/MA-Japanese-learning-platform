@@ -1,6 +1,0 @@
-{
-  "name": "Ma Japanese",
-  "description": "A luxurious full-stack Japanese language learning platform focusing on standard and premium aesthetic with a fully stateful learn loop, custom placement testing, library, achievements, flashcard, and certificates.",
-  "requestFramePermissions": ["microphone"],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
